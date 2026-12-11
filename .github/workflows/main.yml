@@ -24,7 +24,8 @@ jobs:
           gradle-version: '9.3.1'
           
       - name: Keystore உருவாக்கு
-        run: keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -d "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
+        run: keytool -genkeypair -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 10000
+      
 
       - name: APK கட்டு
         run: gradle assembleDebug
