@@ -1,0 +1,6 @@
+{
+  "name": "PyNotes",
+  "description": "Developer notes and Python code runner app with cloud sync, search, find and replace, pagination, and file export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
